@@ -1,0 +1,4 @@
+# Stall Tickets
+An original midnight festival anime stall keeper and actual bounded paper-ticket FIFO queue. Issue increasing ticket numbers, serve the first waiting visitor, and return the most recent served ticket to the front if space allows. The six-ticket waiting limit prevents overfilling and preserves queue order. Last served, waiting and served counts are derived from real state. Reset restores three sample waiting tickets. Fictional local example; no customer details, payment, real orders or external communication.
+
+Serve standalone or pack locally with `npm pack ./stall-queue`. Package name reserved, no npm publishing. Original WebP `assets/festival-stallkeeper.webp`. Native keyboard/touch and reduced motion, no runtime dependencies or network. The bubbling `yoru-queue-change` event contains copied waiting/served arrays, next ticket and capacity.
