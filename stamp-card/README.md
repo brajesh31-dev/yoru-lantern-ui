@@ -1,0 +1,4 @@
+# Moon Stamps
+An original anime festival stamp keeper and an actual self-contained SVG souvenir card. Toggle six decorative illustrated geometric motifs, choose one of three ink colors and edit the card title. The vector card and selected count reflect real selections. Reset restores the two example stamps. Download exports the exact current SVG with internal symbols and text, no external image or font references. Fictional memory card only, not an actual credential, admission ticket or real stamp.
+
+Serve standalone or pack locally with `npm pack ./stamp-card`. Reserved package name, no npm publishing. Original generated WebP `assets/festival-stamp-keeper.webp` in the manga scene, vector-only souvenir output. Native keyboard/touch buttons and reduced motion, no network or runtime dependencies. The bubbling `yoru-stamp-change` event contains title, ink and selected decorative stamp IDs.
