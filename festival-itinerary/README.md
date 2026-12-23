@@ -1,0 +1,4 @@
+# Night Parade
+Original midnight festival anime visitor and a real local itinerary planner. Select any of six fictional events between 18:00 and 21:00. The timeline reflects their actual start/end positions, calculates pairwise positive time overlaps, selected duration sum and unique occupied minutes (union of intervals). Touching endpoints are not conflicts. Clear or reset freely. No real schedules, travel durations, event attendance claims or bookings.
+
+Serve standalone or use `npm pack ./festival-itinerary` for a local archive. Reserved package name, no npm publication. Original WebP `assets/program-visitor.webp`. Native keyboard/touch checkboxes, reduced motion, no network/runtime dependencies. The bubbling `yoru-itinerary-change` event contains selected events, conflict pairs, sum and unique duration.
