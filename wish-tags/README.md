@@ -1,0 +1,4 @@
+# Wish Ribbons
+An original midnight festival anime wish-arch visitor and a local paper tag board. Add notes up to 140 characters, choose one of four paper tints, edit or remove entries, undo the most recent removal and download the actual notes as UTF-8 text. Twelve-tag capacity prevents overfilling; edits remain available at capacity. Two seeded example wishes are illustrative. All data is session-only unless downloaded. No actual public posting, messaging, collection or religious claim; avoid sensitive information.
+
+Serve standalone or use `npm pack ./wish-tags` locally. Package name reserved, no registry publishing. Original WebP: `assets/wish-tag-visitor.webp`. Native keyboard/touch and reduced-motion support, no external runtime dependencies or network. The bubbling `yoru-wishes-change` event provides a copied tag list and capacity.
