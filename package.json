@@ -1,0 +1,32 @@
+{
+  "name": "@brajesh31-dev/yoru-lantern-ui",
+  "version": "0.1.0",
+  "description": "Six original midnight festival manga UI chapters with functional craft, planning and export controls.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "art",
+    "lantern-designer",
+    "stall-queue",
+    "festival-itinerary",
+    "token-budget",
+    "wish-tags",
+    "stamp-card"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/yoru-lantern-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "manga",
+    "festival",
+    "lantern",
+    "ui"
+  ]
+}
