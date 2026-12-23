@@ -1,0 +1,4 @@
+# Paper Glow
+An original midnight festival anime artisan and a physical CSS paper lantern designer. Choose round, oval or cylinder; edit any paper color or select four color presets; choose one of three printed patterns; adjust brightness and switch the decorative light on/off. The actual CSS shape/pattern/color/glow settings and spoken caption track real choices, and reset restores the sample. This is an illustrative local preview, not a real flame or electrical device.
+
+Serve standalone or pack locally with `npm pack ./lantern-designer`. Reserved package name, no registry publishing. Original generated WebP: `assets/lantern-artisan.webp`. Native keyboard/touch and reduced-motion support. No network or runtime dependencies. The bubbling `yoru-lantern-change` event contains shape, color, pattern, brightness, light state and effective brightness.
