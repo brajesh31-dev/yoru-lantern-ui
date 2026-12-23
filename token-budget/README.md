@@ -1,0 +1,4 @@
+# Festival Purse
+An original midnight festival anime visitor and a tangible fictional token budget. Choose an allowance from 0–60 whole imaginary tokens, add any of five illustrative item choices while they fit, and undo the most recent choice. Items beyond the remaining allowance are disabled. Attempts to lower the budget below spent tokens retain the previous valid amount. The number of drawn tokens exactly matches remaining units. This is a fictional local budget model, not real prices, purchasing, payment or financial guidance.
+
+Serve standalone or use `npm pack ./token-budget` for a local archive. Package name reserved, no npm publishing. Original generated WebP: `assets/token-visitor.webp`. Native keyboard controls, reduced-motion option, no network or runtime dependencies. The bubbling `yoru-purse-change` event includes budget, spent, remaining and copied ledger.
