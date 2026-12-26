@@ -1,0 +1,121 @@
+{
+  "version": "0.1.0",
+  "reviewedSourceCommit": "270a4cd7c26bee3da35f4a489e551b2367e84234",
+  "controls": [
+    {
+      "slug": "lantern-designer",
+      "name": "Paper Glow",
+      "description": "Paper Glow, an original festival anime CSS lantern customizer.",
+      "files": [
+        {
+          "path": "lantern-designer/lantern-designer.js",
+          "sha256": "0bee39aca57e754c0f4ce79c328a85d23de5027b17704e8c4fc62fc89f7613bb"
+        },
+        {
+          "path": "lantern-designer/lantern-designer.css",
+          "sha256": "a9bb1e3761cc46dd04ceb0ef8d1361e6ae246dc7304e299d1d69ea38c5fbbe43"
+        },
+        {
+          "path": "types/lantern-designer.d.ts",
+          "sha256": "53c4687cc64d5bcd747fedc6896dbee62fd1a2d15e2e6e1daa4c7d4b7254c731"
+        }
+      ]
+    },
+    {
+      "slug": "stall-queue",
+      "name": "Stall Tickets",
+      "description": "Stall Tickets, an original festival anime bounded FIFO queue.",
+      "files": [
+        {
+          "path": "stall-queue/stall-queue.js",
+          "sha256": "b9cd208bc67d47a052bec6f3263f875a588faec8def140ae2b0780aaff055fd9"
+        },
+        {
+          "path": "stall-queue/stall-queue.css",
+          "sha256": "7c41e97789bd78cd471c5311f1844b8721ecc842ad951ee645a2f428cc0fb01b"
+        },
+        {
+          "path": "types/stall-queue.d.ts",
+          "sha256": "b57c944c6cdcc0493a89f11756c0460a67967056afd82acfdb1d775f424c1187"
+        }
+      ]
+    },
+    {
+      "slug": "festival-itinerary",
+      "name": "Night Parade",
+      "description": "Night Parade, an original festival anime itinerary overlap planner.",
+      "files": [
+        {
+          "path": "festival-itinerary/festival-itinerary.js",
+          "sha256": "f07b426c6fe51d66cb32997430d5cc1035ad2ff1bc5f588e0fec9d98f7797592"
+        },
+        {
+          "path": "festival-itinerary/festival-itinerary.css",
+          "sha256": "b6f60f3e04caa57247c661b5c838b7bbad6a9d1ef41f4edb465aae3ae213b5e3"
+        },
+        {
+          "path": "types/festival-itinerary.d.ts",
+          "sha256": "18d15eb6c0c0d3c25f13c37d5b3e8582413da44102c4ef1f58e171c484e9fa60"
+        }
+      ]
+    },
+    {
+      "slug": "token-budget",
+      "name": "Festival Purse",
+      "description": "Festival Purse, an anime fictional token budget and reversible ledger.",
+      "files": [
+        {
+          "path": "token-budget/token-budget.js",
+          "sha256": "8f143722d1cc7c56c77582d7dd053ff2bf7e381e7595f8acf77ad95fb0472f87"
+        },
+        {
+          "path": "token-budget/token-budget.css",
+          "sha256": "e86f31e81543f122b74e5928faa33b3b9aae431e8cb44cbe938a91f48ca73988"
+        },
+        {
+          "path": "types/token-budget.d.ts",
+          "sha256": "f802d6128a33e831a5b7cebb817a092c97ace65c29dfe4473b3bd0660b930004"
+        }
+      ]
+    },
+    {
+      "slug": "wish-tags",
+      "name": "Wish Ribbons",
+      "description": "Wish Ribbons, an original anime festival local note board with text export.",
+      "files": [
+        {
+          "path": "wish-tags/wish-tags.js",
+          "sha256": "57fe8a12579eca25c8d3337f01732d4b18151107f5b2b6aa3544d051fa30cb6b"
+        },
+        {
+          "path": "wish-tags/wish-tags.css",
+          "sha256": "552510b32e6562e564b952f68936ce90a05aba3d89eb971b23a7cfdf3ecca6c0"
+        },
+        {
+          "path": "types/wish-tags.d.ts",
+          "sha256": "38a2b7c662000640cfc60bd1bc1fcb6180ce79ee815528952581d84d51ba0031"
+        }
+      ]
+    },
+    {
+      "slug": "stamp-card",
+      "name": "Moon Stamps",
+      "description": "Moon Stamps, an anime festival memory card with actual self-contained SVG export.",
+      "files": [
+        {
+          "path": "stamp-card/stamp-card.js",
+          "sha256": "53892231b4dbc572c5ec5b174657c0cb8c51c29143676d86ca3e05d13fed1fdf"
+        },
+        {
+          "path": "stamp-card/stamp-card.css",
+          "sha256": "cc5bee2a3d7177627acd973d65c3be492a2c465c4a0734e0f325576b28a568e1"
+        },
+        {
+          "path": "types/stamp-card.d.ts",
+          "sha256": "8f96b7e3efa1140b531a9f53d151b494b8899a476920058a03acc1feb2459ba7"
+        }
+      ]
+    }
+  ],
+  "held": {}
+}
