@@ -1,0 +1,95 @@
+{
+  "slug": "token-budget",
+  "event": "yoru-purse-change",
+  "targetId": "purse",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "budget": 30,
+    "spent": 0,
+    "remaining": 30,
+    "ledger": []
+  },
+  "steps": [
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Add Mini lantern\"]",
+      "expect": {
+        "budget": 30,
+        "spent": 8,
+        "remaining": 22,
+        "ledger": [
+          {
+            "name": "Mini lantern",
+            "cost": 8
+          }
+        ]
+      }
+    },
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Add Paper fan\"]",
+      "expect": {
+        "budget": 30,
+        "spent": 12,
+        "remaining": 18,
+        "ledger": [
+          {
+            "name": "Mini lantern",
+            "cost": 8
+          },
+          {
+            "name": "Paper fan",
+            "cost": 4
+          }
+        ]
+      }
+    },
+    {
+      "action": "fill",
+      "selector": "#budget",
+      "expect": {
+        "budget": 20,
+        "spent": 12,
+        "remaining": 8,
+        "ledger": [
+          {
+            "name": "Mini lantern",
+            "cost": 8
+          },
+          {
+            "name": "Paper fan",
+            "cost": 4
+          }
+        ]
+      },
+      "value": "20"
+    },
+    {
+      "action": "click",
+      "selector": "#undo",
+      "expect": {
+        "budget": 20,
+        "spent": 8,
+        "remaining": 12,
+        "ledger": [
+          {
+            "name": "Mini lantern",
+            "cost": 8
+          }
+        ]
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "budget": 30,
+        "spent": 0,
+        "remaining": 30,
+        "ledger": []
+      }
+    }
+  ]
+}
