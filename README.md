@@ -120,3 +120,7 @@ Existing original code [MIT license](LICENSE) retained. Original generated illus
 ## Installable original-code previews
 
 See the [distribution guide](docs/DISTRIBUTION.md) for the six individual package commands, the umbrella entry points, exact archive verification and explicit npm staging deferral. The original illustrated gallery is separate. Public package availability is asserted only after verification.
+
+### Verified v0.1.0 original-code distribution
+
+Six standalone controls and umbrella are now verified public on GitHub Packages. [Seven named prereleases](https://github.com/brajesh31-dev/yoru-lantern-ui/releases) have all 21 attachments verified. [Publication run](https://github.com/brajesh31-dev/yoru-lantern-ui/actions/runs/51976147069) · [Exact archive inventory](docs/STAGING-INVENTORY.md) · [Distribution and installation](docs/DISTRIBUTION.md). Fourteen npm archives across both scopes remain stage-ready, none submitted. The original illustrated gallery is unchanged. Direct jsDelivr bytes remain unverified.
