@@ -8,14 +8,14 @@ Paper Glow needs its documented CSS/DOM controls. Moon Stamps serializes local d
 
 ## Exact preview archive scope
 
-| Channel | Scope | Candidate count |
+| Channel | Scope | Archive count |
 |---|---|---:|
 | GitHub Packages | @brajesh31-dev | 7 |
 | Named prereleases | This repository | 7 |
 | Personal npm stage-ready only | @brajesh31 | 7 |
 | Organization npm stage-ready only | @brajesh31-dev | 7 |
 
-Version 0.1.0 is intended; check exact public version availability before installing. GitHub Packages and public npm are distinct registries. Actual public npm submissions remain deferred for both scopes.
+Version 0.1.0 was verified public on GitHub Packages only; confirm exact version availability at install time. GitHub Packages and public npm are distinct registries. Actual public npm submissions remain deferred for both scopes.
 
 | Control and guide | Umbrella subpath | Individual GitHub Packages install |
 |---|---|---|
@@ -63,3 +63,7 @@ No public npm scope is submitted from this archive/release workflow. The owner r
 ## Privacy, security and source rights
 
 The fictional festival models are local. Do not put real payment, reservation or personal details in example values. Wish text and decorative souvenir titles can be private; review local downloads before sharing. Stamp Card's SVG is text/geometry generated from internal documented consumer markup. Source art stays separate from code-only packages. See [privacy](privacy.md), [security](../SECURITY.md), [integration](integration.md), [testing](testing.md) and [governance](governance.md). Exact hashes verify byte identity, not ownership of every third-party asset.
+
+## Verified publication
+
+The exact reviewed source commit `d81fd24ba9528991688334ae5c01f6fe19ad126e` passed all four hosted checks. Seven public GitHub Packages and seven named prereleases were verified, including all 21 attached archives/evidence/checksum assets matched against local size and SHA-256. [Publication workflow](https://github.com/brajesh31-dev/yoru-lantern-ui/actions/runs/51976147069) passed all eight jobs. The [durable archive inventory](STAGING-INVENTORY.md) records all 21 archives including 14 unsubmitted public npm scope archives. Seven live sitemap paths and canonical metadata verified. Direct CDN byte verification remains unverified due to network policy.
