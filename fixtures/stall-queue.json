@@ -1,0 +1,80 @@
+{
+  "slug": "stall-queue",
+  "event": "yoru-queue-change",
+  "targetId": "stall",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "waiting": [
+      1,
+      2,
+      3
+    ],
+    "served": [],
+    "nextTicket": 4,
+    "capacity": 6
+  },
+  "steps": [
+    {
+      "action": "click",
+      "selector": "#issue",
+      "expect": {
+        "waiting": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "served": [],
+        "nextTicket": 5,
+        "capacity": 6
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#serve",
+      "expect": {
+        "waiting": [
+          2,
+          3,
+          4
+        ],
+        "served": [
+          1
+        ],
+        "nextTicket": 5,
+        "capacity": 6
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#undo",
+      "expect": {
+        "waiting": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "served": [],
+        "nextTicket": 5,
+        "capacity": 6
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "waiting": [
+          1,
+          2,
+          3
+        ],
+        "served": [],
+        "nextTicket": 4,
+        "capacity": 6
+      }
+    }
+  ]
+}
