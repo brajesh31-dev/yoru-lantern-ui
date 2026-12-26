@@ -1,0 +1,104 @@
+{
+  "slug": "wish-tags",
+  "event": "yoru-wishes-change",
+  "targetId": "wishes",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "tags": [
+      {
+        "id": 1,
+        "note": "More evenings under the lanterns.",
+        "tint": "coral"
+      },
+      {
+        "id": 2,
+        "note": "A little courage for tomorrow.",
+        "tint": "gold"
+      }
+    ],
+    "capacity": 12
+  },
+  "steps": [
+    {
+      "action": "fill",
+      "selector": "#note",
+      "expect": null,
+      "value": "A quiet evening."
+    },
+    {
+      "action": "select",
+      "selector": "#tint",
+      "expect": null,
+      "value": "jade"
+    },
+    {
+      "action": "click",
+      "selector": "#submit",
+      "expect": {
+        "tags": [
+          {
+            "id": 1,
+            "note": "More evenings under the lanterns.",
+            "tint": "coral"
+          },
+          {
+            "id": 2,
+            "note": "A little courage for tomorrow.",
+            "tint": "gold"
+          },
+          {
+            "id": 3,
+            "note": "A quiet evening.",
+            "tint": "jade"
+          }
+        ],
+        "capacity": 12
+      }
+    },
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Remove tag 3\"]",
+      "expect": {
+        "tags": [
+          {
+            "id": 1,
+            "note": "More evenings under the lanterns.",
+            "tint": "coral"
+          },
+          {
+            "id": 2,
+            "note": "A little courage for tomorrow.",
+            "tint": "gold"
+          }
+        ],
+        "capacity": 12
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#undo",
+      "expect": {
+        "tags": [
+          {
+            "id": 1,
+            "note": "More evenings under the lanterns.",
+            "tint": "coral"
+          },
+          {
+            "id": 2,
+            "note": "A little courage for tomorrow.",
+            "tint": "gold"
+          },
+          {
+            "id": 3,
+            "note": "A quiet evening.",
+            "tint": "jade"
+          }
+        ],
+        "capacity": 12
+      }
+    }
+  ]
+}
