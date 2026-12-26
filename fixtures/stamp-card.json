@@ -1,0 +1,71 @@
+{
+  "slug": "stamp-card",
+  "event": "yoru-stamp-change",
+  "targetId": "stamps",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "title": "A night under lanterns",
+    "ink": "coral",
+    "stamps": [
+      "lantern",
+      "flower"
+    ]
+  },
+  "steps": [
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Toggle Moon stamp\"]",
+      "expect": {
+        "title": "A night under lanterns",
+        "ink": "coral",
+        "stamps": [
+          "lantern",
+          "moon",
+          "flower"
+        ]
+      }
+    },
+    {
+      "action": "select",
+      "selector": "#ink",
+      "expect": {
+        "title": "A night under lanterns",
+        "ink": "jade",
+        "stamps": [
+          "lantern",
+          "moon",
+          "flower"
+        ]
+      },
+      "value": "jade"
+    },
+    {
+      "action": "fill",
+      "selector": "#title",
+      "expect": {
+        "title": "Evening memory",
+        "ink": "jade",
+        "stamps": [
+          "lantern",
+          "moon",
+          "flower"
+        ]
+      },
+      "value": "Evening memory"
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "title": "A night under lanterns",
+        "ink": "coral",
+        "stamps": [
+          "lantern",
+          "flower"
+        ]
+      }
+    }
+  ]
+}
