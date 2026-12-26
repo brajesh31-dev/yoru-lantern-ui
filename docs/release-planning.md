@@ -17,3 +17,7 @@ Stamp Card source uses original geometric symbols/text in DOM and explicit XML s
 5. Verify actual authorized release metadata, checksums and artifact readback before claiming publication. Planned names do not imply npm availability; npm actual submission deferred.
 
 See [testing](testing.md), [governance](governance.md), [license](../LICENSE). This plan itself neither publishes nor changes any source or manifest.
+
+## Verified preview outcome
+
+Source commit `d81fd24ba9528991688334ae5c01f6fe19ad126e` passed the required four hosted gates. Seven public code-only GitHub Packages and seven named prereleases were verified. The [release run](https://github.com/brajesh31-dev/yoru-lantern-ui/actions/runs/51976147069) completed all eight jobs with exact 21 attachment hashes and sizes. See [distribution](DISTRIBUTION.md) and [archive inventory](STAGING-INVENTORY.md). Public npm submission remains deferred, original source and art remain unchanged.
