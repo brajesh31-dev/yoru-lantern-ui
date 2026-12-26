@@ -1,0 +1,152 @@
+{
+  "slug": "festival-itinerary",
+  "event": "yoru-itinerary-change",
+  "targetId": "parade",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "selected": [
+      {
+        "name": "Lantern craft",
+        "start": "18:00",
+        "end": "18:35"
+      },
+      {
+        "name": "Dance stage",
+        "start": "19:20",
+        "end": "20:00"
+      },
+      {
+        "name": "Closing bells",
+        "start": "20:35",
+        "end": "21:00"
+      }
+    ],
+    "overlaps": [],
+    "selectedMinutes": 100,
+    "uniqueMinutes": 100
+  },
+  "steps": [
+    {
+      "action": "check",
+      "selector": "input[aria-label=\"Folk music\"]",
+      "expect": {
+        "selected": [
+          {
+            "name": "Lantern craft",
+            "start": "18:00",
+            "end": "18:35"
+          },
+          {
+            "name": "Folk music",
+            "start": "18:20",
+            "end": "19:05"
+          },
+          {
+            "name": "Dance stage",
+            "start": "19:20",
+            "end": "20:00"
+          },
+          {
+            "name": "Closing bells",
+            "start": "20:35",
+            "end": "21:00"
+          }
+        ],
+        "overlaps": [
+          {
+            "a": "Lantern craft",
+            "b": "Folk music",
+            "minutes": 15
+          }
+        ],
+        "selectedMinutes": 145,
+        "uniqueMinutes": 130
+      }
+    },
+    {
+      "action": "check",
+      "selector": "input[aria-label=\"Lantern walk\"]",
+      "expect": {
+        "selected": [
+          {
+            "name": "Lantern craft",
+            "start": "18:00",
+            "end": "18:35"
+          },
+          {
+            "name": "Folk music",
+            "start": "18:20",
+            "end": "19:05"
+          },
+          {
+            "name": "Dance stage",
+            "start": "19:20",
+            "end": "20:00"
+          },
+          {
+            "name": "Lantern walk",
+            "start": "19:45",
+            "end": "20:25"
+          },
+          {
+            "name": "Closing bells",
+            "start": "20:35",
+            "end": "21:00"
+          }
+        ],
+        "overlaps": [
+          {
+            "a": "Lantern craft",
+            "b": "Folk music",
+            "minutes": 15
+          },
+          {
+            "a": "Dance stage",
+            "b": "Lantern walk",
+            "minutes": 15
+          }
+        ],
+        "selectedMinutes": 185,
+        "uniqueMinutes": 155
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#clear",
+      "expect": {
+        "selected": [],
+        "overlaps": [],
+        "selectedMinutes": 0,
+        "uniqueMinutes": 0
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "selected": [
+          {
+            "name": "Lantern craft",
+            "start": "18:00",
+            "end": "18:35"
+          },
+          {
+            "name": "Dance stage",
+            "start": "19:20",
+            "end": "20:00"
+          },
+          {
+            "name": "Closing bells",
+            "start": "20:35",
+            "end": "21:00"
+          }
+        ],
+        "overlaps": [],
+        "selectedMinutes": 100,
+        "uniqueMinutes": 100
+      }
+    }
+  ]
+}
