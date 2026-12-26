@@ -1,0 +1,80 @@
+{
+  "slug": "lantern-designer",
+  "event": "yoru-lantern-change",
+  "targetId": "lantern",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "shape": "round",
+    "color": "#ef9665",
+    "pattern": "ribs",
+    "brightness": 70,
+    "lit": true,
+    "effectiveBrightness": 70
+  },
+  "steps": [
+    {
+      "action": "select",
+      "selector": "#shape",
+      "expect": {
+        "shape": "oval",
+        "color": "#ef9665",
+        "pattern": "ribs",
+        "brightness": 70,
+        "lit": true,
+        "effectiveBrightness": 70
+      },
+      "value": "oval"
+    },
+    {
+      "action": "click",
+      "selector": "button[data-color=\"#81c8b5\"]",
+      "expect": {
+        "shape": "oval",
+        "color": "#81c8b5",
+        "pattern": "ribs",
+        "brightness": 70,
+        "lit": true,
+        "effectiveBrightness": 70
+      }
+    },
+    {
+      "action": "press",
+      "selector": "#brightness",
+      "expect": {
+        "shape": "oval",
+        "color": "#81c8b5",
+        "pattern": "ribs",
+        "brightness": 100,
+        "lit": true,
+        "effectiveBrightness": 100
+      },
+      "value": "End"
+    },
+    {
+      "action": "click",
+      "selector": "#toggle",
+      "expect": {
+        "shape": "oval",
+        "color": "#81c8b5",
+        "pattern": "ribs",
+        "brightness": 100,
+        "lit": false,
+        "effectiveBrightness": 0
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "shape": "round",
+        "color": "#ef9665",
+        "pattern": "ribs",
+        "brightness": 70,
+        "lit": true,
+        "effectiveBrightness": 70
+      }
+    }
+  ]
+}
