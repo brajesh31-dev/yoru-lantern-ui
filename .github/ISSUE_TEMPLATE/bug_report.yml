@@ -1,0 +1,42 @@
+name: Existing festival chapter bug
+description: Report a real defect in an existing local control or gallery.
+title: "[Bug]: "
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Existing chapter and exact route
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Source commit or Pages run
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual local model behavior
+      description: Include queue order, overlap, token balance, wish edit, SVG or lantern state as relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Synthetic reproduction
+      description: Browser, viewport, input, motion preference, standalone/embedded.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Non-sensitive evidence and skipped checks
+      description: No actual private wishes, customer/payment information or real tickets.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety
+      options:
+        - label: I omitted private data and am not disclosing a vulnerability publicly.
+          required: true
