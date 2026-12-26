@@ -1,0 +1,28 @@
+name: Documentation correction
+description: Correct an actual interface, source, export or availability statement.
+title: "[Docs]: "
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Exact existing document and revision
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: Missing or inaccurate claim with evidence
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Proposed accurate guidance
+      description: Preserve six controls/art/source, distinguish source, actual Pages and code-only scope.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Actual link/source/test evidence
+      description: No private notes, real event/payment information or sensitive content.
